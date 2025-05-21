@@ -54,7 +54,7 @@ GitHub integration offers several advantages:
 ### Step 1: Set up Your Repository
 
 1. Create a repository on GitHub
-2. Structure your content according to the [[Directory Structure](https://claude.ai/chat/Directory-Structure)](Directory-Structure) guidelines
+2. Structure your content according to the [[Directory Structure](https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure)](Directory-Structure) guidelines
 3. Add your Markdown files and metadata
 
 Example repository structure:
@@ -127,7 +127,7 @@ More content...
 Even more content...
 ```
 
-### Option 2: [Directory Structure](https://claude.ai/chat/Directory-Structure)
+### Option 2: [Directory Structure](https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure)
 
 1. Create a directory structure following the [Directory Structure](Directory-Structure) guidelines
 2. Compress the entire directory as a ZIP file
@@ -157,6 +157,6 @@ php generate.php --github=username/repository --branch=main --output=/path/to/ou
 
 ## Next Steps
 
-- Learn about [[Configuration Options](https://claude.ai/chat/Configuration-Reference)](Configuration-Reference)
-- Explore the recommended [[Directory Structure](https://claude.ai/chat/Directory-Structure)](Directory-Structure)
-- Discover [[Advanced Features](https://claude.ai/chat/Advanced-Features)](Advanced-Features) like custom act titles
+- Learn about [[Configuration Options](https://github.com/Ubivis/bookcreator/wiki/4-%E2%80%90-Configuration-Reference)](Configuration-Reference)
+- Explore the recommended [[Directory Structure](https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure)](Directory-Structure)
+- Discover [[Advanced Features](https://github.com/Ubivis/bookcreator/wiki/6-%E2%80%90-Advanced-Features)](Advanced-Features) like custom act titles

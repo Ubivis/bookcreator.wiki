@@ -203,6 +203,6 @@ The generator embeds metadata in the PDF file for better integration with digita
 
 Now that you understand the advanced features:
 
-- Check the [[Configuration Reference](https://claude.ai/chat/Configuration-Reference)](Configuration-Reference) for all available options
-- Review [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) if you encounter any issues
-- Read the [[FAQ](https://claude.ai/chat/FAQ)](FAQ) for answers to common questions
+- Check the [[Configuration Reference](https://github.com/Ubivis/bookcreator/wiki/3-%E2%80%90-Configuration-Reference)](Configuration-Reference) for all available options
+- Review [[Troubleshooting](https://github.com/Ubivis/bookcreator/wiki/7-%E2%80%90-Troubleshooting)](Troubleshooting) if you encounter any issues
+- Read the [[FAQ](https://github.com/Ubivis/bookcreator/wiki/8-%E2%80%90-FAQ)](FAQ) for answers to common questions

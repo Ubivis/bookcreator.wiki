@@ -61,7 +61,7 @@ MyBook/
     └── ...
 ```
 
-See the [[Directory Structure](https://claude.ai/chat/Directory-Structure)](Directory-Structure) page for complete details.
+See the [[Directory Structure](https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure)](Directory-Structure) page for complete details.
 
 ### How do I add images to my book?
 
@@ -182,7 +182,7 @@ The generator includes these fonts by default:
 
 Custom font support is currently limited. You can only use the built-in fonts listed above.
 
-## [Troubleshooting](https://claude.ai/chat/Troubleshooting)
+## [Troubleshooting](https://github.com/Ubivis/bookcreator/wiki/7-%E2%80%90-Troubleshooting)
 
 ### Why are my images not displaying?
 

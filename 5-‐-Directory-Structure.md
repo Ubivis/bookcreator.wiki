@@ -161,6 +161,6 @@ When using GitHub to host your book content, you can create a repository with th
 
 Now that you understand the directory structure:
 
-- Learn about [[Configuration Options](https://github.com/Ubivis/bookcreator/wiki/3-%E2%80%90-Configuration-Reference)](Configuration-Reference)
+- Learn about [[Configuration Options](https://github.com/Ubivis/bookcreator/wiki/4-%E2%80%90-Configuration-Reference)](Configuration-Reference)
 - Explore [[Advanced Features](https://github.com/Ubivis/bookcreator/wiki/6-%E2%80%90-Advanced-Features)](Advanced-Features)
 - Check [[Troubleshooting](https://github.com/Ubivis/bookcreator/wiki/8-%E2%80%90-FAQ)](Troubleshooting) if you encounter any issues

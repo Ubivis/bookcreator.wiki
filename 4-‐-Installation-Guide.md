@@ -146,4 +146,4 @@ If you see the interface and can generate a PDF, the installation was successful
 
 ## Next Steps
 
-Now that you've installed the generator, head over to the [[Usage Guide](https://claude.ai/chat/Usage-Guide)](Usage-Guide) to learn how to use it to create your first PDF book.
+Now that you've installed the generator, head over to the [[Usage Guide](https://github.com/Ubivis/bookcreator/wiki/2-%E2%80%90-Usage%E2%80%90Guide)](Usage-Guide) to learn how to use it to create your first PDF book.

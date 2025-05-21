@@ -103,9 +103,9 @@ cover_image | String | Empty | Path to cover image file (relative to root)
 <p>To validate your <code>metadata.json</code> file, you can use online tools like JSONLint (https://jsonlint.com/) to ensure it has the correct format before using it with the generator.</p>
 <h2>Next Steps</h2>
 <ul>
-<li>Review the recommended <a href="https://claude.ai/chat/Directory-Structure">Directory Structure</a></li>
-<li>Explore <a href="https://claude.ai/chat/Advanced-Features">Advanced Features</a></li>
-<li>Check <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a> if you encounter any issues</li>
+<li>Review the recommended <a href="https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure">Directory Structure</a></li>
+<li>Explore <a href="https://github.com/Ubivis/bookcreator/wiki/6-%E2%80%90-Advanced-Features">Advanced Features</a></li>
+<li>Check <a href="https://github.com/Ubivis/bookcreator/wiki/7-%E2%80%90-Troubleshooting">Troubleshooting</a> if you encounter any issues</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Configuration Reference
@@ -312,6 +312,6 @@ To validate your `metadata.json` file, you can use online tools like JSONLint (h
 
 ## Next Steps
 
-- Review the recommended [[Directory Structure](https://claude.ai/chat/Directory-Structure)](Directory-Structure)
-- Explore [[Advanced Features](https://claude.ai/chat/Advanced-Features)](Advanced-Features)
-- Check [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) if you encounter any issues
+- Review the recommended [[Directory Structure](https://github.com/Ubivis/bookcreator/wiki/5-%E2%80%90-Directory-Structure)](Directory-Structure)
+- Explore [[Advanced Features](https://github.com/Ubivis/bookcreator/wiki/6-%E2%80%90-Advanced-Features)](Advanced-Features)
+- Check [[Troubleshooting](https://github.com/Ubivis/bookcreator/wiki/7-%E2%80%90-Troubleshooting)](Troubleshooting) if you encounter any issues

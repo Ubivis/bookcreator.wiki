@@ -18,8 +18,8 @@ This guide covers the installation process for the Markdown to PDF Book Generato
 Clone the repository using Git:
 
 ```bash
-git clone https://github.com/username/markdown-pdf-book-generator.git
-cd markdown-pdf-book-generator
+git clone https://github.com/Ubivis/bookcreator.git
+cd bookcreator
 ```
 
 Alternatively, download the ZIP file from GitHub and extract it to your web server directory.

@@ -225,5 +225,5 @@ If you've tried everything and still can't resolve the issue:
 
 ## Next Steps
 
-- Review the [[Configuration Reference](https://github.com/Ubivis/bookcreator/wiki/3-%E2%80%90-Configuration-Reference)](Configuration-Reference) to ensure your settings are correct
+- Review the [[Configuration Reference](https://github.com/Ubivis/bookcreator/wiki/4-%E2%80%90-Configuration-Reference)](Configuration-Reference) to ensure your settings are correct
 - Check the [[FAQ](https://github.com/Ubivis/bookcreator/wiki/8-%E2%80%90-FAQ)](FAQ) for answers to common questions
